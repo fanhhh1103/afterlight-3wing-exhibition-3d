@@ -1,0 +1,14 @@
+{
+  "width": 1024, "height": 1024, "spp": 576, "max_bounces": 5,
+  "probe_count": 1638, "probe_grid": [14,9,13], "probe_spp": 512,
+  "threads": 8, "elapsed_sec": 183.274, "triangles": 25864, "bvh_nodes": 24361,
+  "charts": 28, "texels": 494394, "gutter": 2,
+  "mean_direct_rgb": [0.283473,0.296503,0.297704], "mean_bounce_rgb": [0.0385435,0.0368667,0.0296938],
+  "shaded_wall_texels": 0, "shaded_wall_sunlit": 0, "shaded_wall_bounce_rgb": [0,0,0],
+  "corridor_ceiling_texels": 0, "corridor_ceiling_lit_by_lamps": 0, "corridor_ceiling_bounce_rgb": [0,0,0],
+  "vault_at_ribs_rgb": [0,0,0], "vault_mid_bay_rgb": [0,0,0],
+  "geothermal_crown_texels": 0, "crown_direct_rgb": [0,0,0], "crown_bounce_rgb": [0,0,0],
+  "soffit_texels": 65500, "soffit_sunlit": 0, "soffit_sky_rgb": [0.0253734,0.0169661,0.00715929], "soffit_bounce_rgb": [0.0448845,0.0439677,0.0375964],
+  "glass_fnv32": 3720887147, "pane_texels": 0, "transmitted_texels": 0,
+  "filtered_sun_rgb": [0,0,0], "white_wall_shade_texels": 0, "white_wall_bounce_rgb": [0,0,0]
+}
